@@ -31,5 +31,7 @@ Using [Viz Palette](https://projects.susielu.com/viz-palette?colors=[%22#1295d8%
 #00778b,
 #72cdf4,
 #7c7e7f,
-#beb6af,
+#beb6af
+
+[Viz Palette link](https://projects.susielu.com/viz-palette?colors=[%22#e44c9a%22,%22#feb2e0%22,%22#ff6e1b%22,%22#ffd200%22,%22#00778b%22,%22#72cdf4%22,%22#7c7e7f%22,%22#beb6af%22]&backgroundColor=%22white%22&fontColor=%22black%22&mode=%22normal%22) for easy reference. 
 
