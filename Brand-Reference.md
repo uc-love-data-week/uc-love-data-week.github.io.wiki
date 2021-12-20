@@ -35,3 +35,9 @@ Using [Viz Palette](https://projects.susielu.com/viz-palette?colors=[%22#1295d8%
 
 [Viz Palette link](https://projects.susielu.com/viz-palette?colors=[%22#e44c9a%22,%22#feb2e0%22,%22#ff6e1b%22,%22#ffd200%22,%22#00778b%22,%22#72cdf4%22,%22#7c7e7f%22,%22#beb6af%22]&backgroundColor=%22white%22&fontColor=%22black%22&mode=%22normal%22) for easy reference. 
 
+[Reduced further](https://projects.susielu.com/viz-palette?colors=[%22#ff6e1b%22,%22#ffd200%22,%22#72cdf4%22,%22#00778b%22,%22#7f7c7e%22,%22#beb6af%22]) for color blind accessibility.  #ff6e1b,
+#ffd200,
+#72cdf4,
+#00778b,
+#7f7c7e,
+#beb6af
