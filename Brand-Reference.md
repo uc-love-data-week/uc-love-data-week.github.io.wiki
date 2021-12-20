@@ -20,3 +20,16 @@ University of California [Color Guidelines](https://brand.universityofcalifornia
 #8f8884,
 #beb6af,
 #dbd5cd
+
+### Identified Colors for Website
+Using [Viz Palette](https://projects.susielu.com/viz-palette?colors=[%22#1295d8%22,%22#ffb511%22,%22#005581%22,%22#72cdf4%22,%22#ffd200%22,%22#ffe552%22,%22#ff6e1b%22,%22#ff8f28%22,%22#e44c9a%22,%22#feb2e0%22,%22#00778b%22,%22#00a3ad%22,%22#7c7e7f%22,%22#8f8884%22,%22#beb6af%22,%22#dbd5cd%22]&backgroundColor=%22white%22&fontColor=%22black%22&mode=%22normal%22) to identify similar colors, the colors are reduced to
+
+#e44c9a,
+#feb2e0,
+#ff6e1b,
+#ffd200,
+#00778b,
+#72cdf4,
+#7c7e7f,
+#beb6af,
+
