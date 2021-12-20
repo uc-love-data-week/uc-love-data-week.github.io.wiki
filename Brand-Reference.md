@@ -22,9 +22,9 @@ University of California [Color Guidelines](https://brand.universityofcalifornia
 #dbd5cd
 
 ### Identified Colors for Website
-Using [Viz Palette](https://projects.susielu.com/viz-palette?colors=[%22#1295d8%22,%22#ffb511%22,%22#005581%22,%22#72cdf4%22,%22#ffd200%22,%22#ffe552%22,%22#ff6e1b%22,%22#ff8f28%22,%22#e44c9a%22,%22#feb2e0%22,%22#00778b%22,%22#00a3ad%22,%22#7c7e7f%22,%22#8f8884%22,%22#beb6af%22,%22#dbd5cd%22]&backgroundColor=%22white%22&fontColor=%22black%22&mode=%22normal%22) to identify similar colors, the colors are reduced to
+Use [Viz Palette](https://projects.susielu.com/viz-palette?colors=[%22#1295d8%22,%22#ffb511%22,%22#005581%22,%22#72cdf4%22,%22#ffd200%22,%22#ffe552%22,%22#ff6e1b%22,%22#ff8f28%22,%22#e44c9a%22,%22#feb2e0%22,%22#00778b%22,%22#00a3ad%22,%22#7c7e7f%22,%22#8f8884%22,%22#beb6af%22,%22#dbd5cd%22]&backgroundColor=%22white%22&fontColor=%22black%22&mode=%22normal%22) if you need to identify similar colors.
 
-[Reduced further](https://projects.susielu.com/viz-palette?colors=[%22#ff8f28%22,%22#ffe552%22,%22#1295d8%22,%22#00a3ad%22,%22#feb2e0%22]&backgroundColor=%22white%22&fontColor=%22black%22&mode=%22protanopia%22) for color blind accessibility on the calendar.  #ff8f28, 
+[Reduced](https://projects.susielu.com/viz-palette?colors=[%22#ff8f28%22,%22#ffe552%22,%22#1295d8%22,%22#00a3ad%22,%22#feb2e0%22]&backgroundColor=%22white%22&fontColor=%22black%22&mode=%22protanopia%22) for color blind accessibility on the calendar.  #ff8f28, 
 #ffe552, 
 #1295d8,
 #00a3ad,
