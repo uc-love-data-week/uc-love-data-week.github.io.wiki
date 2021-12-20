@@ -1,7 +1,7 @@
 ### University of California Brand Guidelines
 University of California [Color Guidelines](https://brand.universityofcalifornia.edu/guidelines/color.html#!secondary-colors)
 
-### Primary Colors
+#### Primary Colors
 #1295d8,
 #ffb511,
 #005581,
@@ -9,7 +9,7 @@ University of California [Color Guidelines](https://brand.universityofcalifornia
 #ffd200,
 #ffe552,
 
-### Secondary Colors
+#### Secondary Colors
 #ff6e1b,
 #ff8f28,
 #e44c9a,
