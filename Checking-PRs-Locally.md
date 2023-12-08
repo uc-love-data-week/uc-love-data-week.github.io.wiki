@@ -13,7 +13,7 @@ A useful syntax to keep track of which PR is attached to which local branch is
 
 `git checkout pr12345`
 
-`git checkout` main will take you back to the main branch.
+`git checkout main` will take you back to the main branch.
 
 
 ***
