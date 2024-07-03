@@ -51,7 +51,11 @@ In the body of the file there are references to content in the associated `_incl
 
 Tracking a piece of content through data/includes/layout/pages is useful. And mistakes happen, or rather, sometimes we're not as consistent as we could or should be. But as long as the website works, it works! In this case, the layout specified on the calendar page is '2023_default' but the layout on the landing page for 2023, as specified in `_2023_pages/index.html` is '2023_home'. That's why the [2023 landing page .html file](https://github.com/uc-love-data-week/uc-love-data-week.github.io/blob/main/_2023_pages/index.html) looks 'clean' compared to the [2023 calendar .html file](https://github.com/uc-love-data-week/uc-love-data-week.github.io/blob/main/_2023_pages/calendar.html) which needs to include extra content from `_includes`.
 
-Other folders and content of note:
+#### In summary
+
+The includes, layout, pages, and data files are all connected and changes to one will auto-populate changes in others. Ultimately, the .yml files in `_YYYY_data` are the most important files. Updating the content in these .yml files will update content everywhere on the site, where that content comes from the .yml files (so: dates, workshop descriptions, campus contacts, registration links, etc.) Everything else has to do with how the web pages look, what content they contain, and what pages are publicly accessible. 
+
+#### Other folders and content of note
 
 ##### assets
 
