@@ -14,6 +14,6 @@ The `css` folder contains css files. These mostly don't need to be updated unles
 
 The `_utilities` and `feeds` folders are related to the search functionality. 
 
-The `_utilities` folder
+The `_utilities` folder contains Python code `feedbuilder.py` to aggregate workshop descriptions from current and prior Love Data Week events. It publishes these descriptions in a public, machine-readable feed. 
 
-The `feeds` folder contains output from `feedbuilder.py` in `_utilities`. The feedbuilder.py script aggregates workshop descriptions from current and prior Love Data Week events. It publishes these descriptions in a public, machine-readable feed. The feed is available in two formats, XML and JSON. During the [process of archiving the previous year](https://github.com/uc-love-data-week/uc-love-data-week.github.io/wiki/Process-to-archive-prior-year), these files should be updated by running `feedbuilder.py`.
+The `feeds` folder contains output from `feedbuilder.py` in `_utilities`. The feed is available in two formats, XML and JSON. During the [process of archiving the previous year](https://github.com/uc-love-data-week/uc-love-data-week.github.io/wiki/Process-to-archive-prior-year), these files should be updated by running `feedbuilder.py`.
