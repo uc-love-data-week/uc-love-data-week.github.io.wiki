@@ -27,3 +27,10 @@ Be sure to also add the year to the dropdown menu for 'previous years'.
 Also need to update `workshops_info.html` in `includes` to reflect year:
 
 ![image](https://github.com/uc-love-data-week/uc-love-data-week.github.io/assets/12926059/7e826f04-bf74-449e-b3f9-3bf46a36eecc)
+
+#### 3) Run `_utilities/feedbuilder.py` to update content in `feeds` to include that year's workshops.
+
+See [scripts readme file (FEEDME.md)](https://github.com/uc-love-data-week/uc-love-data-week.github.io/blob/main/_utilities/FEEDME.md) for full details.
+
+
+
