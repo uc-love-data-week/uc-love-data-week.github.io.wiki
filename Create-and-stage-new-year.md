@@ -10,3 +10,8 @@ Your changes will look something like this:
 
 ![image](https://github.com/uc-love-data-week/uc-love-data-week.github.io/assets/12926059/a2cfc247-0bea-40f7-ad64-ee16cfe23427)
 
+3. In `_config.yml` in repository home directory, add current year `_YYYY_pages` to `include` for google site verification:
+
+![image](https://github.com/uc-love-data-week/uc-love-data-week.github.io/assets/12926059/9bd41997-867f-4db0-80df-50a23626613c)
+
+(Note: ignore `_2016_pages` in this list. That is the original `pages` folder that came with this website template, we just haven't gotten around to deleting it.)
