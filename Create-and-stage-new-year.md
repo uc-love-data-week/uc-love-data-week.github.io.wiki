@@ -1,0 +1,1 @@
+Note: can be done simultaneously with [archiving prior year](https://github.com/uc-love-data-week/uc-love-data-week.github.io/wiki/Process-to-archive-prior-year), but do not forget to archive!
