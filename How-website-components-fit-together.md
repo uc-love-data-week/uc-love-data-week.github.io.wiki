@@ -2,6 +2,28 @@ An overview of how website components fit together.
 
 There are four main categories of folders: pages, data, includes, and layouts.
 
+#### _YYYY_pages
+
+The `_pages` folders contains the .html files that create the pages on the UC Love Data Week website. 
+
+The folder are named by year and each year's folder contains multiple .html files corresponding to a page on the website. For example, [`_2023_pages`](https://github.com/uc-love-data-week/uc-love-data-week.github.io/tree/main/_2023_pages) contains the .html files for the workshops page, calendar page, etc. on the [2023 UC Love Data Week site](https://uc-love-data-week.github.io/2023/). 
+
+The .html files reference content in `_layouts` and `_data`.
+
+
+
+
+
+
+
+#### _includes
+
+The [`_includes`](https://github.com/uc-love-data-week/uc-love-data-week.github.io/tree/main/_includes) folder contains sub-folders for each year.
+
+#### _layouts
+
+The [`_layouts`](https://github.com/uc-love-data-week/uc-love-data-week.github.io/tree/main/_layouts) folder contains 2-3 .html files for each year.
+
 #### _data
 
 The [`_data`](https://github.com/uc-love-data-week/uc-love-data-week.github.io/tree/main/_data) folder contains sub-folders for each year. Each year's sub-folder contains .yml files specifying content for: participating campuses, campus contacts, event dates, workshop types, and workshop details.
@@ -17,8 +39,21 @@ Things to know about these .yml files, with examples linked from 2024 files:
     - the `img` field should be the name of the associated image from `assets/img`. This does _not_ need the relative path, just the file name of the image.
     - all `name` fields should be unique for that year's .yml file
     - the `org` field under `speakers` should match the org abbreviation as specified in `campuses.yml`
-    - The fields for `description`, `registration-page`, `recording`, and `slides` will default to 'coming soon' text if fields are left blank.
+    - The fields for `description`, `registration-page`, `recording`, and `slides` will default to some type of 'coming soon' text if fields are left blank. Exact text is specified in `calendar.html` in the `_includes` folder for that year.
 
+#### How these fit together
+
+It is helpful to do a side-by-side comparison to familiarize with how this works in practice. For instance, `agenda.html` file looks like this:
+
+![image](https://github.com/uc-love-data-week/uc-love-data-week.github.io/assets/12926059/f60c07ab-a1c4-4660-bd3f-9424a22ca344)
+
+The associated web page looks like this:
+
+![image](https://github.com/uc-love-data-week/uc-love-data-week.github.io/assets/12926059/7a030a6c-655a-4ca9-be9e-7b0396cdfdfc)
+
+At the very top, note the `layout` field. This indicates which .html file in `_layouts` this web page is associated with. The layout will usually be 'default', but when [staging new content](https://github.com/uc-love-data-week/uc-love-data-week.github.io/wiki/Create-and-stage-new-year), having a 'placeholder' layout can be useful to test out new content and features without having it live on the main website.
+
+Next, the `permalink` field is used to identify the page address off the base URL [https://uc-love-data-week.github.io/](https://uc-love-data-week.github.io/). In this example, the 2023 has been archived, so the base URL is followed by the year to indicate that this is the 2023 site, and then the page name, which in this case is 'agenda'. For the current/live site pages, the permalinks will be direct to the page name (agenda, calendar, etc.); years are added to the path during the [archiving process](https://github.com/uc-love-data-week/uc-love-data-week.github.io/wiki/Process-to-archive-prior-year).
 
 Other folders and content of note:
 
