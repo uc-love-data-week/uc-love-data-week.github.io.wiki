@@ -1,4 +1,5 @@
 Getting Started
+- [How website components fit together](https://github.com/uc-love-data-week/uc-love-data-week.github.io/wiki/How-website-components-fit-together)
 - [Check the website locally](https://github.com/uc-love-data-week/uc-love-data-week.github.io/wiki/How-to-check-the-website-locally)
 
 Reference 
