@@ -6,13 +6,13 @@ Previous years are also retrievable by adding `/YYYY` after the main base URL. F
 
 Archiving process:
 
-* Update permalinks in `.html` files in `_YYYY_pages` folder to include year. 
+#### 1) Update permalinks in `.html` files in `_YYYY_pages` folder to include year. 
 
 For current live site, permalinks are named to correspond to named page on website, such as `https://uc-love-data-week.github.io/agenda`. For archiving, permalinks include the associated year in `/YYYY/` prior to the named page, such as `https://uc-love-data-week.github.io/2023/agenda`.
 
 ![image](https://github.com/uc-love-data-week/uc-love-data-week.github.io/assets/12926059/0db30acb-7e35-48d3-af03-eebe009f51f3)
 
-* Update header menu to reflect year
+#### 2) Update header menu to reflect year
 
 Similar to above, live site header menu is default named to not include year. Header menu on archived site needs to include year, to keep year's site self-contained, rather than redirect back to live/current year site. 
 
