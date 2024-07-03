@@ -49,6 +49,8 @@ Next, the `permalink` field is used to identify the page address off the base UR
 
 In the body of the file there are references to content in the associated `_includes` folder. This tells the webpage to include the components described in these .html files.
 
+Tracking a piece of content through data/includes/layout/pages is useful. And mistakes happen, or rather, sometimes we're not as consistent as we could or should be. But as long as the website works, it works! In this case, the layout specified on the calendar page is '2023_default' but the layout on the landing page for 2023, as specified in `_2023_pages/index.html` is '2023_home'. That's why the [2023 landing page .html file](https://github.com/uc-love-data-week/uc-love-data-week.github.io/blob/main/_2023_pages/index.html) looks 'clean' compared to the [2023 calendar .html file](https://github.com/uc-love-data-week/uc-love-data-week.github.io/blob/main/_2023_pages/calendar.html) which needs to include extra content from `_includes`.
+
 Other folders and content of note:
 
 ##### assets
