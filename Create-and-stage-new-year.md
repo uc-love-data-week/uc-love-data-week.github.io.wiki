@@ -28,5 +28,5 @@ The web team can work on updating the new files until such point that the new ye
 
 ![image](https://github.com/uc-love-data-week/uc-love-data-week.github.io/assets/12926059/8caa1449-6cb5-4733-b457-5e567e284cab)
 
-    Note: need to update this 'coming soon' message to directly link to our search functionality for past content, rather than just saying 'check out past content'.
+_Note: need to update this 'coming soon' message to directly link to our search functionality for past content, rather than just saying 'check out past content'._
 
