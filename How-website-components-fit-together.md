@@ -43,15 +43,17 @@ Things to know about these .yml files, with examples linked from 2024 files:
 
 #### How these fit together
 
-It is helpful to do a side-by-side comparison to familiarize with how this works in practice. For instance, `agenda.html` file looks like this:
+It is helpful to do a side-by-side comparison to familiarize with how this works in practice. 
 
-![image](https://github.com/uc-love-data-week/uc-love-data-week.github.io/assets/12926059/f60c07ab-a1c4-4660-bd3f-9424a22ca344)
+For instance, the 2023 agenda web page looks like this:
 
-The associated web page looks like this:
+![image](https://github.com/uc-love-data-week/uc-love-data-week.github.io/assets/12926059/e25f71dc-bd4b-4b74-81f4-c49d54c3aca9)
+
+And the associated 2023 `agenda.html` file looks like this:
 
 ![image](https://github.com/uc-love-data-week/uc-love-data-week.github.io/assets/12926059/7a030a6c-655a-4ca9-be9e-7b0396cdfdfc)
 
-At the very top, note the `layout` field. This indicates which .html file in `_layouts` this web page is associated with. The layout will usually be 'default', but when [staging new content](https://github.com/uc-love-data-week/uc-love-data-week.github.io/wiki/Create-and-stage-new-year), having a 'placeholder' layout can be useful to test out new content and features without having it live on the main website.
+At the very top of the .html file, note the `layout` field. This indicates which .html file in `_layouts` this web page is associated with. The layout will usually be 'default', but when [staging new content](https://github.com/uc-love-data-week/uc-love-data-week.github.io/wiki/Create-and-stage-new-year), having a 'placeholder' layout can be useful to test out new content and features without having it live on the main website.
 
 Next, the `permalink` field is used to identify the page address off the base URL [https://uc-love-data-week.github.io/](https://uc-love-data-week.github.io/). In this example, the 2023 has been archived, so the base URL is followed by the year to indicate that this is the 2023 site, and then the page name, which in this case is 'agenda'. For the current/live site pages, the permalinks will be direct to the page name (agenda, calendar, etc.); years are added to the path during the [archiving process](https://github.com/uc-love-data-week/uc-love-data-week.github.io/wiki/Process-to-archive-prior-year).
 
