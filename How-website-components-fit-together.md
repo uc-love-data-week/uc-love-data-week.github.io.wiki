@@ -1,28 +1,24 @@
 An overview of how website components fit together.
 
-There are four main categories of folders: pages, data, includes, and layouts.
-
-#### _YYYY_pages
-
-The `_pages` folders contains the .html files that create the pages on the UC Love Data Week website. 
-
-The folder are named by year and each year's folder contains multiple .html files corresponding to a page on the website. For example, [`_2023_pages`](https://github.com/uc-love-data-week/uc-love-data-week.github.io/tree/main/_2023_pages) contains the .html files for the workshops page, calendar page, etc. on the [2023 UC Love Data Week site](https://uc-love-data-week.github.io/2023/). 
-
-The .html files reference content in `_layouts` and `_data`.
+There are four main categories of folders: pages, includes, layouts, and data.
 
 #### _includes
 
-The [`_includes`](https://github.com/uc-love-data-week/uc-love-data-week.github.io/tree/main/_includes) folder contains sub-folders for each year.
+The [`_includes`](https://github.com/uc-love-data-week/uc-love-data-week.github.io/tree/main/_includes) sub-folders are named by year and each year's folder contains multiple .html files corresponding to a discrete piece of content on the website. This includes content like the header menu, contact information at bottom of home page, the UC Love Data Week logo, etc. 
 
 #### _layouts
 
-The [`_layouts`](https://github.com/uc-love-data-week/uc-love-data-week.github.io/tree/main/_layouts) folder contains 2-3 .html files for each year.
+The [`_layouts`](https://github.com/uc-love-data-week/uc-love-data-week.github.io/tree/main/_layouts) folder contains 2-3 .html files for each year. These files specify which pieces of content from that year's `_includes` should be included on that particular web page. For instance, the home page would likely include `sponsors.html` and `contact.html` but other pages of the website, like the calendar page, may not include those components. 
+
+#### _YYYY_pages
+
+The `_pages` folders contains the .html files that specify the pages on the UC Love Data Week website. This may be as simple as a reference to a specific layout .html file, or it may include references to content from both `_layouts` and `_includes`.
 
 #### _data
 
 The [`_data`](https://github.com/uc-love-data-week/uc-love-data-week.github.io/tree/main/_data) folder contains sub-folders for each year. Each year's sub-folder contains .yml files specifying content for: participating campuses, campus contacts, event dates, workshop types, and workshop details.
 
-The .yml files are arguably the most important part of the website. All other folders lay out how the website looks, functions, and fits together, but the .yml files in `_data` are what actually contain the content specific to the event.
+The .yml files are arguably the most important part of the website. All other folders lay out how the website looks, functions, and fits together, but the .yml files in `_data` are what actually contain the content specific to the event. This is the content that populates the .html files in `_includes`.
 
 Things to know about these .yml files, with examples linked from 2024 files:
 
@@ -51,7 +47,7 @@ At the very top of the .html file, note the `layout` field. This indicates which
 
 Next, the `permalink` field is used to identify the page address off the base URL [https://uc-love-data-week.github.io/](https://uc-love-data-week.github.io/). In this example, the 2023 has been archived, so the base URL is followed by the year to indicate that this is the 2023 site, and then the page name, which in this case is 'agenda'. For the current/live site pages, the permalinks will be direct to the page name (agenda, calendar, etc.); years are added to the path during the [archiving process](https://github.com/uc-love-data-week/uc-love-data-week.github.io/wiki/Process-to-archive-prior-year).
 
-In the body of the file there are references to 
+In the body of the file there are references to content in the associated `_includes` folder. This tells the webpage to include the components described in these .html files.
 
 Other folders and content of note:
 
