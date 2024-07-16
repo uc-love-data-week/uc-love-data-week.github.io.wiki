@@ -1,6 +1,6 @@
 Welcome to the UC Love Data Week website wiki!
 
-For an overview of repository content and how this website is structured, review the [how website components fit togther.](https://github.com/uc-love-data-week/uc-love-data-week.github.io/wiki/How-website-components-fit-together) page.
+For an overview of repository content and how this website is structured, review the [how website components fit together.](https://github.com/uc-love-data-week/uc-love-data-week.github.io/wiki/How-website-components-fit-together) page.
 
 If you've joined the UC Love Data Week web team:
 
