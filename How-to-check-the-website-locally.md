@@ -12,16 +12,8 @@ To build the website locally, open a new command prompt window (terminal, git-ba
 
 __Update July 2024__
 
-If you encounter this error after following the above directions: 
+There is an issue in the [a recent version of Ruby and jekyll](https://github.com/jekyll/jekyll/issues/8523) regarding `webricks`. 
 
-`Dependency Error: Yikes! It looks like you don't have jekyll-seo-tag or one of its dependencies installed. In order to use Jekyll as currently configured, you'll need to install this gem. If you've run Jekyll with `bundle exec`, ensure that you have included the jekyll-seo-tag gem in your Gemfile as well. The full error message from Ruby is: 'cannot load such file -- jekyll-seo-tag' If you run into trouble, you can find helpful resources at https://jekyllrb.com/help/!`
+In theory (not working, but noting in case it works for others) Run `bundle init` to create a Gemfile ([instructional reference](https://jekyllrb.com/tutorials/using-jekyll-with-bundler/)). Then run `bundle add webrick`, then `bundle add jekyll`. After these run successfully, run `bundle exec jekyll new --force --skip-bundle .` then `bundle install`.  You should now we able to serve the website locally with `bundle exec jekyll serve`. 
 
-This is due to an issue in the [most recent version of Ruby](https://github.com/jekyll/jekyll/issues/8523) regarding `webricks`. 
-
-Tentative solution (not working, but works in theory):
-
-Run `bundle init` to create a Gemfile ([instructional reference](https://jekyllrb.com/tutorials/using-jekyll-with-bundler/)). Then run `bundle add webrick`, then `bundle add jekyll`. 
-
-After these run successfully, run `bundle exec jekyll new --force --skip-bundle .` then `bundle install`. 
-
-You should now we able to serve the website locally with `bundle exec jekyll serve`. 
+What did work was uninstalling and reinstalling jekyll. Original directions work ok with `ruby 3.2.4` and `jekyll 4.3.3` versions.
