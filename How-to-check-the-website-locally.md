@@ -9,3 +9,19 @@ When you're finished installing Jekyll and Bundler using `gem install jekyll bun
 There is no gemfile, but it requires `jekyll-sitemap`.  Run on the command line `gem install jekyll-sitemap` to install.  
 
 To build the website locally, open a new command prompt window (terminal, git-bash, etc), navigate to the local uc-love-data-week repository, then execute `jekyll serve`.
+
+__Update July 2024__
+
+If you encounter this error after following the above directions: 
+
+`Dependency Error: Yikes! It looks like you don't have jekyll-seo-tag or one of its dependencies installed. In order to use Jekyll as currently configured, you'll need to install this gem. If you've run Jekyll with `bundle exec`, ensure that you have included the jekyll-seo-tag gem in your Gemfile as well. The full error message from Ruby is: 'cannot load such file -- jekyll-seo-tag' If you run into trouble, you can find helpful resources at https://jekyllrb.com/help/!`
+
+This is due to an issue in the [most recent version of Ruby](https://github.com/jekyll/jekyll/issues/8523) regarding `webricks`. 
+
+Solution:
+
+Run `bundle init` to create a Gemfile ([instructional reference](https://jekyllrb.com/tutorials/using-jekyll-with-bundler/)). Then run `bundle add webrick`, then `bundle add jekyll`. 
+
+After these run successfully, run `bundle exec jekyll new --force --skip-bundle .` then `bundle install`. 
+
+You should now we able to serve the website locally with `bundle exec jekyll serve`. 
