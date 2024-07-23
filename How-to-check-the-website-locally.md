@@ -18,7 +18,7 @@ If you encounter this error after following the above directions:
 
 This is due to an issue in the [most recent version of Ruby](https://github.com/jekyll/jekyll/issues/8523) regarding `webricks`. 
 
-Solution:
+Tentative solution (not working, but works in theory):
 
 Run `bundle init` to create a Gemfile ([instructional reference](https://jekyllrb.com/tutorials/using-jekyll-with-bundler/)). Then run `bundle add webrick`, then `bundle add jekyll`. 
 
