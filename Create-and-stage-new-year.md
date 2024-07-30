@@ -1,4 +1,4 @@
-Note: can be done simultaneously with [archiving prior year](https://github.com/uc-love-data-week/uc-love-data-week.github.io/wiki/Process-to-archive-prior-year).
+Note: Before a new year's website is created, be sure to [archive the prior year's site](https://github.com/uc-love-data-week/uc-love-data-week.github.io/wiki/Process-to-archive-prior-year).
 
 To create and stage the files for the new year's site:
 
