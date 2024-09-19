@@ -2,7 +2,7 @@ Note: Before a new year's website is created, be sure to [archive the prior year
 
 To create and stage the files for the new year's site:
 
-#### 1) Make a copy of current year's content in `data/yml_YYYY`, `_includes/YYYY_includes`, `_layouts`, and `_YYYY_pages`. 
+#### 1) Make a copy of current year's content in `_data/yml_YYYY`, `_includes/YYYY_includes`, `_layouts`, and `_YYYY_pages`. 
 
 #### 2) Update `YYYY` in these new files to corresponding year.
 
