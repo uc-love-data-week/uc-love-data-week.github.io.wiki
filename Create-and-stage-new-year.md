@@ -22,11 +22,12 @@ The web team can work on updating the new files until such point that the new ye
 
 * Any year reference in `_includes/`, `_layouts/`, and `_pages/` needs to be updated to current year. A search and replace is usually the easiest way to do this (e.g., search '2023' and replace with '2024'). 
 * Year-specific information in `_data/` should be updated. Confirm or update campus contacts (listed in `contacts.yml`) and event dates for that year (`dates.yml`). 
-* Create a layout option that includes 'coming soon' information and does not include the calendar. This is the layout to specify in `index.html` that will act as a placeholder until the site is fully updated with the new year's content. 
-    This may include commenting out portions of the year's `header-menu.html` in `_includes/` so that workshops and calendar etc. are not available. 
-    Also uncomment out line 296 in `calendar.html` in the year's `_includes/`. This will trigger placeholder text saying 'calendar coming soon'.
-
-![image](https://github.com/uc-love-data-week/uc-love-data-week.github.io/assets/12926059/8caa1449-6cb5-4733-b457-5e567e284cab)
-
-_Note: need to update this 'coming soon' message to directly link to our search functionality for past content, rather than just saying 'check out past content'._
-
+* Create a layout option (`YYY_home_TBA.html`) that includes 'coming soon' information from `interim.html` and does not include the calendar. This is the layout to specify in `index.html` that will act as a placeholder until the site is fully updated with the new year's content. The new  layout (YYYY_home_TBA.html) file should include the following:
+  ` {% include 2025_includes/intro.html %}`
+   `{% include 2025_includes/interim.html %}`
+   `{% include 2025_includes/sponsors.html %}`
+   `{% include 2025_includes/contact.html %}`
+   `{% include 2025_includes/footer.html %}`
+   `{% include 2025_includes/js.html %}`
+* Comment out portions of the year's `header-menu.html` in `_includes/` so that speakers, workshops, and calendar are not available. 
+   
