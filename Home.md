@@ -6,7 +6,7 @@ If you've joined the UC Love Data Week web team:
 
 As a first step, you will need to make sure you can [render the website locally](https://github.com/uc-love-data-week/uc-love-data-week.github.io/wiki/How-to-check-the-website-locally). 
 
-All contributors [create their own fork](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/fork-a-repo) of this repository. Your copy is your 'development' copy, and all changes and updates to the primary website are [submitted as pull requests and reviewed by another member](https://github.com/uc-love-data-week/uc-love-data-week.github.io/wiki/Checking-PRs-Locally) of the team.
+All contributors [create their own fork](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/fork-a-repo) of this repository. Your copy is your 'development' copy, and all changes and updates to the primary website are [submitted as pull requests and reviewed by another member](https://github.com/uc-love-data-week/uc-love-data-week.github.io/wiki/Checking-PRs-Locally) of the team. __Before starting any development work, be sure your dev copy is synced and up to date with the main repository.__
 
 _Note: review can be skipped for minor changes, such as updating a workshop title. Feel free to merge your own PR in that case. However, all major changes to website functionality will benefit from having another team member review before incorporating to live site._
 
