@@ -10,7 +10,7 @@ There is no gemfile, but it requires `jekyll-sitemap`.  Run on the command line 
 
 To build the website locally, open a new command prompt window (terminal, git-bash, etc), navigate to the local uc-love-data-week repository, then execute `jekyll serve`.
 
-(You may get an error that you don't have jekyll-seo-tag installed. If so, relaunch the command line and run `gem install jekyll-sitemap`.) 
+You may get an error that you don't have jekyll-seo-tag installed. If so, relaunch the command line and run `gem install jekyll-sitemap`.
 
 __Update July 2024__
 
