@@ -6,9 +6,11 @@ We recommend git-bash ([installation instructions](https://carpentries.github.io
 
 When you're finished installing Jekyll and Bundler using `gem install jekyll bundler`, check that Jekyll has been installed correctly executing `jekyll -v`.  
 
-There is no gemfile, but it requires `jekyll-sitemap`.  Run on the command line `gem install jekyll-sitemap` to install.  
+There is no gemfile, but it requires `jekyll-sitemap`.  Run on the command line `gem install jekyll-sitemap` to install.
 
 To build the website locally, open a new command prompt window (terminal, git-bash, etc), navigate to the local uc-love-data-week repository, then execute `jekyll serve`.
+
+(You may get an error that you don't have jekyll-seo-tag installed. If so, relaunch the command line and run `gem install jekyll-sitemap`.) 
 
 __Update July 2024__
 
