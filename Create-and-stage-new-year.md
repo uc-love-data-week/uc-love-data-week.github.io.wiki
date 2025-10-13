@@ -29,5 +29,6 @@ The web team can work on updating the new files until such point that the new ye
     - `{% include 2025_includes/contact.html %}`
     - `{% include 2025_includes/footer.html %}`
     - `{% include 2025_includes/js.html %}`
+* Double check for any year-specific links in the `YYYY_includes` files noted above.
 * Comment out portions of the year's `header-menu.html` in `_includes/` so that speakers, workshops, and calendar are not available. 
    
