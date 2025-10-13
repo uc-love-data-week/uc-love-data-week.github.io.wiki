@@ -29,6 +29,7 @@ Things to know about these .yml files, with examples linked from 2024 files:
     - the `img` field should be the name of the associated image from `assets/img`. This does _not_ need the relative path, just the file name of the image.
     - all `name` fields should be unique for that year's .yml file
     - the `org` field under `speakers` should match the org abbreviation as specified in `campuses.yml`
+    - the `type` field should match the type abbreviation options as specified in `workshop_type.yml`
     - The fields for `description`, `registration-page`, `recording`, and `slides` will default to some type of 'coming soon' text if fields are left blank. Exact text is specified in `calendar.html` in the `_includes` folder for that year.
     - Encapsulate text for `description` and `title` fields in "double-quotes" and use `&quot;` when an apostrophe or single-quote is needed.
     - If formatting is needed in the `description` and `title` fields, such as bullet points, use html coding.
