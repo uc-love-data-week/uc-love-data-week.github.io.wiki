@@ -4,6 +4,8 @@ Before a new year's website is created, the prior year's website is archived. Si
 
 Previous years are also retrievable by adding `/YYYY` after the main base URL. For example `https://uc-love-data-week.github.io/2023/`.
 
+_NOTE_: Starting with 2025, all .html permlinks included the year from the start. This makes the archiving process much simpler: the only step that should be needed is adding the archived year to the dropdown menu for 'previous years' (part of Step 2 below). However, the steps below are maintained here since they remain useful to double check during the annual archiving process. Step 3 is useful to re-run during archiving, in case additional content has been added.
+
 Archiving process:
 
 #### 1) Update permalinks for all `.html` files in `_YYYY_pages` folder to include archive site year.  
