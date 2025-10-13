@@ -21,7 +21,7 @@ Your changes will look something like this:
 The web team can work on updating the new files until such point that the new year's website is ready to go live. Steps to take before that point:
 
 * Any year reference in `_includes/`, `_layouts/`, and `_pages/` needs to be updated to current year. A search and replace is usually the easiest way to do this (e.g., search '2023' and replace with '2024'). 
-* Year-specific [[text](url)](https://github.com/uc-love-data-week/uc-love-data-week.github.io/wiki/How-website-components-fit-together#_data) should be updated. Confirm or update campus contacts (listed in `contacts.yml`) and event dates for that year (`dates.yml`). 
+* Year-specific [[information in `_data`](https://github.com/uc-love-data-week/uc-love-data-week.github.io/wiki/How-website-components-fit-together#_data)] should be updated. Confirm or update campus contacts (listed in `contacts.yml`) and event dates for that year (`dates.yml`). 
 * Create a layout option (`YYY_home_TBA.html`) that includes 'coming soon' information from `interim.html` and does not include the calendar. This is the layout to specify in `index.html` that will act as a placeholder until the site is fully updated with the new year's content. The new  layout (YYYY_home_TBA.html) file should include the following:
     - ` {% include 2025_includes/intro.html %}`
     - `{% include 2025_includes/interim.html %}`
