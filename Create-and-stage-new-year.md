@@ -31,4 +31,12 @@ The web team can work on updating the new files until such point that the new ye
     - `{% include 2025_includes/js.html %}`
 * Double check for any year-specific links in the `YYYY_includes` files noted above.
 * Comment out portions of the year's `header-menu.html` in `_includes/` so that speakers, workshops, and calendar are not available. 
+
+#### 5) Update `index.html` in the repo home directory to include the near year's layout.
+
+This will look something like:
+
+<img width="275" height="234" alt="update_index" src="https://github.com/user-attachments/assets/d66dae0b-6a01-4b7e-b01a-d9b985cd0dfa" />
+rl)
+
    
