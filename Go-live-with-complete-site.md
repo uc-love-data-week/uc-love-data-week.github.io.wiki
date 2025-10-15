@@ -54,12 +54,14 @@ For [`workshop_type.yml`](https://github.com/uc-love-data-week/uc-love-data-week
 
 #### 3) Format "live" layout
 
-The .html files in `_YYYY_pages` all use the default layout `YYYY_default` so that there is no need to update layout in these files during switch from interim site to "live" site.
+The .html files in `_YYYY_pages` all use the default layout `YYYY_default` so that there is no need to update layout in these files during switch from interim site to "live" site. Example [2025 default layout](https://github.com/uc-love-data-week/uc-love-data-week.github.io/blob/main/_layouts/2025_default.html) ensures consistent header and footer framework for all pages other than home landing page (e.g., calendar page, agenda page, speakers page, etc.).
+
+As set out in the prior step of creating and staging new year's content, the site uses an [interim layout named `YYYY_home_TBA.html`])https://github.com/uc-love-data-week/uc-love-data-week.github.io/wiki/Create-and-stage-new-year#4-set-up-interim-layout).
 
 
 
 #### 4) Update `index.html` to full site
 
-When there is sufficient content in `workshops.yml` to start advertising UC Love Data Week registrations, update the layout in `index.html` (which is in the main website directory) from the "interim" (TBA) layout to the live (default) layout.
+When there is sufficient content in `workshops.yml` to start advertising UC Love Data Week registrations, update the layout in `index.html` (which is in the main website directory) from the "interim" (TBA) layout to the live (home) layout.
 
 <img width="310" height="209" alt="image" src="https://github.com/user-attachments/assets/52152126-9465-4b9d-bef2-2aee86374bf5" />
