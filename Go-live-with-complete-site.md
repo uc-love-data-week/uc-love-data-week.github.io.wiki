@@ -4,26 +4,8 @@ Note: this workflow assumes you have followed the process for [creating and stag
 
 The basic structure of content in `workshops.yml` is:
 
+<img width="468" height="396" alt="image" src="https://github.com/user-attachments/assets/63e14a03-14cc-4566-8e59-682ee2754443" />
 
-> - title: 
->   name: 
->   speaker-type: "Speaker"
->   speakers: [
->     {name: placeholder1, org: org1},
->     {name: placeholder2, org: org2}
->  ]
->   img: 
->   thumbnail: 
->   alt: 
->   day:
->   time: 
->   start:
->   duration: 
->   type: 
->   description: 
->   registration-page: 
->   recording: 
->   slides: 
 
 
 * For [`workshops.yml`](https://github.com/uc-love-data-week/uc-love-data-week.github.io/blob/main/_data/yml_2024/workshops.yml)
