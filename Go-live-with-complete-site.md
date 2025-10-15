@@ -67,6 +67,6 @@ The "live" layout - the layout used for when the site is "live" with modal works
 
 #### 4) Update `index.html` to full site
 
-When there is sufficient content in `workshops.yml` to start advertising UC Love Data Week registrations, update the layout in `index.html` (which is in the main website directory) from the "interim" (TBA) layout to the live (home) layout.
+When there is sufficient content in `workshops.yml` to start advertising UC Love Data Week registrations, update the layout in `index.html` (which is in the main website directory) from the "interim" (`YYYY_home_TBA`) layout to the live (`YYYY_home`) layout.
 
 <img width="310" height="209" alt="image" src="https://github.com/user-attachments/assets/52152126-9465-4b9d-bef2-2aee86374bf5" />
