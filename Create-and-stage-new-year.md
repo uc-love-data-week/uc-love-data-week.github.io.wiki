@@ -15,13 +15,8 @@ Your changes will look something like this:
 * Double check for any year-specific links in the `YYYY_includes` files noted above.
 * Comment out portions of the year's `header-menu.html` in `_includes/` so that speakers, workshops, and calendar are not available. 
 
+#### 4) Set up interim layout
 
-
-#### 4) Update structural content
-
-
-
-#### 4) Update structural content
 * Create a layout option (`YYY_home_TBA.html`) that includes 'coming soon' information from `interim.html` and does not include the calendar. This is the layout to specify in `index.html` that will act as a placeholder until the site is fully updated with the new year's content. The new  layout (YYYY_home_TBA.html) file should include the following (substitute appropriate year):
     - ` {% include 2025_includes/intro.html %}`
     - `{% include 2025_includes/interim.html %}`
@@ -30,13 +25,15 @@ Your changes will look something like this:
     - `{% include 2025_includes/footer.html %}`
     - `{% include 2025_includes/js.html %}`
 
-#### 4) In `_config.yml` in repository home directory, add current year `_YYYY_pages` to `include` for google site verification:
+#### 5) In `_config.yml` in repository home directory, add current year `_YYYY_pages` to `include` for google site verification:
 
 ![image](https://github.com/uc-love-data-week/uc-love-data-week.github.io/assets/12926059/9bd41997-867f-4db0-80df-50a23626613c)
 
 (Note: ignore `_2016_pages` in this list. That is the original `pages` folder that came with this website template, we just haven't gotten around to deleting it.)
 
-#### 5) Finally, update `index.html` in the repo home directory to include the new year's layout. This will likely first be the interim (TBA) layout, as placeholder while workshop content is decided.
+#### 6) Finally, update `index.html` in the repo home directory to include the new year's layout. 
+
+This will likely first be the interim (TBA) layout, as placeholder while workshop content is decided.
 
 This will look something like:
 
