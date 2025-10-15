@@ -4,7 +4,7 @@ Note: this workflow assumes you have followed the process for [creating and stag
 
 The basic structure of content in `workshops.yml` looks like this:
 
-<img width="468" height="396" alt="image" src="https://github.com/user-attachments/assets/63e14a03-14cc-4566-8e59-682ee2754443" />
+<img width="464" height="411" alt="image" src="https://github.com/user-attachments/assets/1a04edb2-9ae3-49af-8793-6a3b861799cf" />
 
 * The `title` field is the workshop title that will be displayed on the website.
 
