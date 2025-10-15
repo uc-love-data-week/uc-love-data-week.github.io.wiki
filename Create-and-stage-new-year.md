@@ -13,7 +13,6 @@ Your changes will look something like this:
 * Any year reference in `_includes/`, `_layouts/`, and `_pages/` needs to be updated to current year. A search and replace is usually the easiest way to do this (e.g., search '2023' and replace with '2024'). 
 * Year-specific [information in `_data`](https://github.com/uc-love-data-week/uc-love-data-week.github.io/wiki/How-website-components-fit-together#_data) should be updated. Confirm or update campus contacts (listed in `contacts.yml`) and event dates for that year (`dates.yml`). 
 * Double check for any year-specific links in the `YYYY_includes` files noted above.
-* Comment out portions of the year's `header-menu.html` in `_includes/` so that speakers, workshops, and calendar are not available. 
 
 #### 4) Set up interim layout
 
@@ -24,6 +23,8 @@ Your changes will look something like this:
     - `{% include 2025_includes/contact.html %}`
     - `{% include 2025_includes/footer.html %}`
     - `{% include 2025_includes/js.html %}`
+
+Be sure to comment out portions of the year's `header-menu.html` in `_includes/` so that speakers, workshops, and calendar are not available. (This should be un-commented out when site is ready to go live with actual content, replacing interim layout.)
 
 #### 5) In `_config.yml` in repository home directory, add current year `_YYYY_pages` to `include` for google site verification:
 
