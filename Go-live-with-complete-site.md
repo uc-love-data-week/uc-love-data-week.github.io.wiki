@@ -2,6 +2,30 @@ Note: this workflow assumes you have followed the process for [creating and stag
 
 #### 1) Populate workshop content in the year's `_data` folder
 
+The basic structure of content in `workshops.yml` is:
+
+`
+- title: 
+  name: 
+  speaker-type: "Speaker"
+  speakers: [
+    {name: placeholder1, org: org1},
+    {name: placeholder2, org: org2}
+ ]
+  img: 
+  thumbnail: 
+  alt: 
+  day:
+  time: 
+  start:
+  duration: 
+  type: 
+  description: 
+  registration-page: 
+  recording: 
+  slides: 
+`
+
 * For [`workshops.yml`](https://github.com/uc-love-data-week/uc-love-data-week.github.io/blob/main/_data/yml_2024/workshops.yml)
     - the `img` field should be the name of the associated image from `assets/img`. This does _not_ need the relative path, just the file name of the image.
     - all `name` fields should be unique for that year's .yml file
