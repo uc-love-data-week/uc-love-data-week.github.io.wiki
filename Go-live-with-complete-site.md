@@ -42,7 +42,7 @@ An example of what this looks like filled out:
 
 <img width="1019" height="462" alt="image" src="https://github.com/user-attachments/assets/a75afe4c-a300-44ee-8867-a4150f2e44be" />
 
-#### Populate logistical content
+#### 2) Populate logistical content
 
 This does not vary much year-to-year. Misc notes:
 
@@ -51,3 +51,15 @@ For [`campuses.yml`](https://github.com/uc-love-data-week/uc-love-data-week.gith
 For [`contacts.yml`](https://github.com/uc-love-data-week/uc-love-data-week.github.io/blob/main/_data/yml_2024/contacts.yml), emails have `&lt;at&gt;` instead of `@`. This is fine.
 
 For [`workshop_type.yml`](https://github.com/uc-love-data-week/uc-love-data-week.github.io/blob/main/_data/yml_2024/workshop_type.yml), the `type_color` field is blank; that is fine.
+
+#### 3) Format "live" layout
+
+The .html files in `_YYYY_pages` all use the default layout `YYYY_default` so that there is no need to update layout in these files during switch from interim site to "live" site.
+
+
+
+#### 4) Update `index.html` to full site
+
+When there is sufficient content in `workshops.yml` to start advertising UC Love Data Week registrations, update the layout in `index.html` (which is in the main website directory) from the "interim" (TBA) layout to the live (default) layout.
+
+<img width="310" height="209" alt="image" src="https://github.com/user-attachments/assets/52152126-9465-4b9d-bef2-2aee86374bf5" />
