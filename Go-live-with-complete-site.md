@@ -2,7 +2,7 @@ Note: this workflow assumes you have followed the process for [creating and stag
 
 #### 1) Populate workshop content in the year's `_data` folder
 
-The basic structure of content in `workshops.yml` is:
+The basic structure of content in `workshops.yml` looks like this:
 
 <img width="468" height="396" alt="image" src="https://github.com/user-attachments/assets/63e14a03-14cc-4566-8e59-682ee2754443" />
 
