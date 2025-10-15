@@ -13,4 +13,5 @@ _Note: review can be skipped for minor changes, such as updating a workshop titl
 The following pages will provide a walkthrough of the process to refresh the content for a new year:
 * [Archiving prior year content](https://github.com/uc-love-data-week/uc-love-data-week.github.io/wiki/Process-to-archive-prior-year)
 * [Stage new year's site](https://github.com/uc-love-data-week/uc-love-data-week.github.io/wiki/Create-and-stage-new-year)
+* [Go live with complete site](https://github.com/uc-love-data-week/uc-love-data-week.github.io/wiki/Go-live-with-complete-site)
 
