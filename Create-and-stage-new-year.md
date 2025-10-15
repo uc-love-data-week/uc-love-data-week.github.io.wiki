@@ -16,7 +16,7 @@ Your changes will look something like this:
 
 #### 4) Set up interim layout
 
-* Create a layout option (`YYY_home_TBA.html`) that includes 'coming soon' information from `interim.html` and does not include the calendar. This is the layout to specify in `index.html` that will act as a placeholder until the site is fully updated with the new year's content. The new  layout (YYYY_home_TBA.html) file should include the following (substitute appropriate year):
+* Confirm there is an interim layout option (`YYYY_home_TBA.html`) that includes 'coming soon' information from `interim.html` and does not include the calendar. This is the layout to specify in `index.html` that will act as a placeholder until the site is fully updated with the new year's content. The new  layout (YYYY_home_TBA.html) file should include the following (substitute appropriate year):
     - ` {% include 2025_includes/intro.html %}`
     - `{% include 2025_includes/interim.html %}`
     - `{% include 2025_includes/sponsors.html %}`
