@@ -24,7 +24,9 @@ Your changes will look something like this:
     - `{% include 2025_includes/footer.html %}`
     - `{% include 2025_includes/js.html %}`
 
-Be sure to comment out portions of the year's `header-menu.html` in `_includes/` so that speakers, workshops, and calendar are not available. (This should be un-commented out when site is ready to go live with actual content, replacing interim layout.)
+Be sure to comment out portions of the year's `header-menu.html` in `_includes/` so that header links for speakers, workshops, and calendar are not on public page. (This should be un-commented out when site is ready to go live with actual content, replacing interim layout.)
+
+Note that these pages still exist and you can review these pages during [local development](https://github.com/uc-love-data-week/uc-love-data-week.github.io/wiki/How-to-check-the-website-locally) but adding the corresponding `YYYY/[thing]` after the URL. For instance, add `2025/calendar` to see the calendar page. 
 
 #### 5) In `_config.yml` in repository home directory, add current year `_YYYY_pages` to `include` for google site verification:
 
