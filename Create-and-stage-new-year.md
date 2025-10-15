@@ -4,7 +4,7 @@ To create and stage the files for the new year's site:
 
 #### 1) Make a copy of current year's content in `_data/yml_YYYY`, `_includes/YYYY_includes`, `_layouts`, and `_YYYY_pages`. 
 
-#### 2) Update `YYYY` in these new file name _and_ contents to corresponding year.
+#### 2) Update `YYYY` in these new file names _and_ the file contents to corresponding year.
 
 Your changes will look something like this:
 
