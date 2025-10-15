@@ -60,7 +60,9 @@ As detailed in the prior step of creating and staging new year's content, the si
 
 The "live" layout - the layout used for when the site is "live" with modal workshop buttons on home page, as well as speaker, calendar, and agenda pages available from header-menu - is specified in `YYYY_home.html`. Example [2025 home layout](https://github.com/uc-love-data-week/uc-love-data-week.github.io/blob/main/_layouts/2025_home.html) is very similar to the default layout, and the TBA layout, but it removes the interim section and adds back in the workshop details.
 
-**NOTE**: You will need to un-comment out portions of the year's `header-menu.html` in `_includes/` so that header links for speakers, workshops, and calendar are on the landing page home header menu.
+**NOTE**: You will need to un-comment out portions of the year's `header-menu.html` in `_includes/` so that header links for speakers, workshops, and calendar are on the landing page home header menu. Also confirm that relevant portions in `intro.html` are un-commented out. ([Example commit changes](https://github.com/uc-love-data-week/uc-love-data-week.github.io/commit/eb9ff5a109db83aaf25ecab4b4fcc8203732f2d3).)
+
+
 
 
 #### 4) Update `index.html` to full site
