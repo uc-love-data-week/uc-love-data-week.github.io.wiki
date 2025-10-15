@@ -56,8 +56,11 @@ For [`workshop_type.yml`](https://github.com/uc-love-data-week/uc-love-data-week
 
 The .html files in `_YYYY_pages` all use the default layout `YYYY_default` so that there is no need to update layout in these files during switch from interim site to "live" site. Example [2025 default layout](https://github.com/uc-love-data-week/uc-love-data-week.github.io/blob/main/_layouts/2025_default.html) ensures consistent header and footer framework for all pages other than home landing page (e.g., calendar page, agenda page, speakers page, etc.).
 
-As set out in the prior step of creating and staging new year's content, the site uses an [interim layout named `YYYY_home_TBA.html`])https://github.com/uc-love-data-week/uc-love-data-week.github.io/wiki/Create-and-stage-new-year#4-set-up-interim-layout).
+As detailed in the prior step of creating and staging new year's content, the site uses an [interim layout named `YYYY_home_TBA.html`](https://github.com/uc-love-data-week/uc-love-data-week.github.io/wiki/Create-and-stage-new-year#4-set-up-interim-layout).
 
+The "live" layout - the layout used for when the site is "live" with modal workshop buttons on home page, as well as speaker, calendar, and agenda pages available from header-menu - is specified in `YYYY_home.html`. Example [2025 home layout](https://github.com/uc-love-data-week/uc-love-data-week.github.io/blob/main/_layouts/2025_home.html) is very similar to the default layout, and the TBA layout, but it removes the interim section and adds back in the workshop details.
+
+**NOTE**: You will need to un-comment out portions of the year's `header-menu.html` in `_includes/` so that header links for speakers, workshops, and calendar are on the landing page home header menu.
 
 
 #### 4) Update `index.html` to full site
