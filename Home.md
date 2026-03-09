@@ -14,4 +14,5 @@ The following pages will provide a walkthrough of the process to refresh the con
 * [Archiving prior year content](https://github.com/uc-love-data-week/uc-love-data-week.github.io/wiki/Process-to-archive-prior-year) (November)
 * [Stage new year's site](https://github.com/uc-love-data-week/uc-love-data-week.github.io/wiki/Create-and-stage-new-year) (December)
 * [Go live with complete site](https://github.com/uc-love-data-week/uc-love-data-week.github.io/wiki/Go-live-with-complete-site) (January)
+* [Wrap up year](https://github.com/uc-love-data-week/uc-love-data-week.github.io/wiki/Wrap-up-year) (March)
 
